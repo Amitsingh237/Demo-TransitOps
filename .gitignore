@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+
+# Build folders
+dist/
+build/
+out/
+.next/
+
+# IDE/Editor configs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Local database fallback
+backend/data/db_mock.json
+
+# Local Upload files (Images and Photos)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
